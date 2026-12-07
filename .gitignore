@@ -1,0 +1,18 @@
+# Local application database and secrets
+/backend/instance/*.db
+/backend/instance/.secret_key
+/backend/instance/.encryption_key
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Frontend
+node_modules/
+dist/
+
+# Environment files
+.env
+.env.*
